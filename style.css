@@ -92,7 +92,7 @@ body {
 }
 .wrapping {
   height: auto;
-  max-width: 32rem;
+  max-width: 80%;
   background-color: rgb(184, 130, 139);
   padding: 2rem;
   display: flex;
