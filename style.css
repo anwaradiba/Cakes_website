@@ -356,6 +356,9 @@ body {
   .left {
     margin-left: 6rem;
   }
+  .wrapping{
+    max-width: 75%;
+  }
 }
 @media screen and (max-width: 390px) {
   html,
